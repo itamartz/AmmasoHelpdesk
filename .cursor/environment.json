@@ -1,0 +1,4 @@
+{
+  "name": "AmmasoHelpdesk (Mono/.NET Framework toolchain)",
+  "install": "bash .cursor/install.sh"
+}
